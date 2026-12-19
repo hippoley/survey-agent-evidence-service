@@ -1,6 +1,6 @@
 # Contract ownership — Evidence Service
 
-Common platform-object vocabulary is owned by [ASI Runtime Core](https://github.com/hippoley/survey-agent-runtime-core/blob/main/contracts/platform-objects.yaml), the canonical contract source in the 14-repository topology. Do not keep a byte-identical local copy.
+Common platform-object vocabulary is owned by [ASI Runtime Core](https://github.com/hippoley/asi-runtime-core/blob/main/contracts/platform-objects.yaml), the canonical contract source in the 14-repository topology. Do not keep a byte-identical local copy.
 
 ## Domain-owned contracts
 
