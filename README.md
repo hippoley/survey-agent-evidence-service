@@ -55,3 +55,13 @@ Evidence
 ## Status
 
 Scaffold only. Implementation intentionally starts from contracts and conformance tests.
+
+## ASI 14-repository target
+
+**Target repository name:** `asi-evidence-service` (the current `survey-agent-*` name is a migration-stage name; repository rename is a separate administrative gate).
+
+**Ownership:** Observer provenance, evidence correlation, assurance verdicts, audit and conformance; not the raw event broker or physical sensor.
+
+This repository remains an independently versioned bounded domain in the 14-repository ASI topology. It is not being folded into a four-plane monolith. See the [canonical 14-repository topology](https://github.com/hippoley/survey-agent-runtime-core/blob/main/docs/ASI/18-fourteen-repository-topology.md).
+
+**Maturity:** architecture/specification unless this README explicitly identifies an executable prototype and its validation evidence. A contract or README does not imply production implementation.
