@@ -1,21 +1,17 @@
-# State machine baseline
+# Evidence and assurance lifecycle
 
-Platform lifecycle vocabulary:
+## Evidence record
+`COLLECTED -> VALIDATED -> CORRELATED -> SEALED`
 
-```text
-CREATED -> READY -> PLANNING -> WAITING_CAPABILITY -> EXECUTING
-        -> WAITING_OBSERVATION -> VERIFYING -> COMPLETED
+Alternative: `QUARANTINED` for invalid provenance, integrity or schema.
 
-Side states:
-WAITING_USER
-WAITING_APPROVAL
-WAITING_RESOURCE
-WAITING_NETWORK
-SUSPENDED
-RETRYING
-COMPENSATING
-CANCELLED
-FAILED
-```
+## Assurance evaluation
+`PENDING -> PASS | FAIL | UNKNOWN | NOT_APPLICABLE`.
 
-Component-specific transitions must be narrower than this baseline, never looser.
+A later independent observation may create a new evaluation revision; do not rewrite the original verdict history.
+
+## Invariants
+- Preserve source, hash, schema version, observer identity/method, freshness and causal links.
+- PASS requires the declared postcondition and sufficient independent evidence.
+- Missing, stale, contradictory or non-independent evidence remains UNKNOWN or FAIL.
+- A trace, command ACK, simulator receipt or executor self-attestation is not sufficient physical proof.
