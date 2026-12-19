@@ -1,8 +1,10 @@
-# Evidence Service — ASI alignment
+# asi-evidence-service — ASI alignment
+
+**New target repository:** `hippoley/asi-evidence-service` (separate destination to be created). **Migration source:** `hippoley/survey-agent-evidence-service`. Transfer this source's Git history, domain docs, contracts, tests, CI and relevant decisions into the new target; do not rename this source in place. Retire the source only after destination acceptance and backup verification.
 
 **Target repository name:** `asi-evidence-service` (the current `survey-agent-*` name is retained only during the migration window). This is one independently versioned bounded domain in the 14-repository ASI topology.
 
-This repository is one implementation boundary inside the technology-neutral **Autonomous Systems Infrastructure (ASI)** program. The canonical architecture, 2026–2030 radar, shared definitions and decision log live in [asi-runtime-core/docs/ASI](https://github.com/hippoley/survey-agent-runtime-core/tree/main/docs/ASI).
+This repository is one implementation boundary inside the technology-neutral **Autonomous Systems Infrastructure (ASI)** program. The canonical architecture, 2026–2030 radar, shared definitions and decision log live in [asi-runtime-core/docs/ASI](https://github.com/hippoley/asi-runtime-core/tree/main/docs/ASI).
 
 ## Mission
 
