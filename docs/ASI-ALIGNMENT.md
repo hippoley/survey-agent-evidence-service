@@ -1,6 +1,8 @@
 # Evidence Service — ASI alignment
 
-This repository is one implementation boundary inside the technology-neutral **Autonomous Systems Infrastructure (ASI)** program. The canonical architecture, 2026–2030 radar, shared definitions and decision log live in [survey-agent-runtime-core/docs/ASI](https://github.com/hippoley/survey-agent-runtime-core/tree/main/docs/ASI).
+**Target repository name:** `asi-evidence-service` (the current `survey-agent-*` name is retained only during the migration window). This is one independently versioned bounded domain in the 14-repository ASI topology.
+
+This repository is one implementation boundary inside the technology-neutral **Autonomous Systems Infrastructure (ASI)** program. The canonical architecture, 2026–2030 radar, shared definitions and decision log live in [asi-runtime-core/docs/ASI](https://github.com/hippoley/survey-agent-runtime-core/tree/main/docs/ASI).
 
 ## Mission
 
